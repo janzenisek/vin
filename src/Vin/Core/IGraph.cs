@@ -1,4 +1,4 @@
-﻿namespace Vin.Core {
+﻿namespace VIN.Core {
   public interface IGraph {
 
     HashSet<INode> Nodes { get; set; }
@@ -13,5 +13,8 @@
     void AddEdge(string label, INode source, INode target, double weight = double.NaN);
     void AddEdges(IEnumerable<IEdge> edges);
 
+    void Decycle();
+    IGraph GetDecycledGraph();
+    double[,] GetAdjacencyMatrix();
   }
 }

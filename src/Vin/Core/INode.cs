@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Vin.Core {
+﻿namespace VIN.Core {
   public interface INode {
     string Label { get; set; }
     double Score { get; set; }

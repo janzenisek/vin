@@ -1,9 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-using System.Threading.Tasks.Dataflow;
-
-namespace Vin.Core {
+﻿namespace VIN.Core {
   public interface IEdge {
     string Label { get; set; }
     double Weight { get; set; }
