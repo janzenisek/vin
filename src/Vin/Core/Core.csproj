@@ -1,9 +1,16 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <AssemblyName>VIN.Core</AssemblyName>
+    <RootNamespace>VIN.Core</RootNamespace>
   </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 1.0.13-alpha fixes the operand order of '-' and '/' in stack evaluation (Algorithm.Predict). -->
+    <PackageReference Include="GPSR.Core" Version="1.0.13-alpha" />
+  </ItemGroup>
 
 </Project>

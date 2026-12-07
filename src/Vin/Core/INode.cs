@@ -1,4 +1,4 @@
-﻿namespace VIN.Core {
+namespace VIN.Core {
   public interface INode {
     string Label { get; set; }
     double Score { get; set; }
